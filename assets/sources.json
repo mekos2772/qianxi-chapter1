@@ -1,0 +1,2687 @@
+[
+  {
+    "file": "wallpaper.png",
+    "source": "frames/ep01/s005_0006.jpg",
+    "box": null,
+    "size": [
+      1024,
+      768
+    ],
+    "use": "foundation-ui"
+  },
+  {
+    "file": "icon-documents.png",
+    "source": [
+      "frames/ep05/s066_0102.jpg",
+      "raw/ep05.mp4 @ 101.000s"
+    ],
+    "box": [
+      0,
+      0,
+      137,
+      79
+    ],
+    "size": [
+      37,
+      37
+    ],
+    "use": "perspective-foundation",
+    "note": "同场景无图标帧差分去除背景，保留原图标；阈值28，透明PNG；去除差分噪点及图标下方小于4px高的残余文字碎片；复用同一经典图标的高分辨率透明候选"
+  },
+  {
+    "file": "icon-computer.png",
+    "source": [
+      "frames/ep05/s066_0102.jpg",
+      "raw/ep05.mp4 @ 101.000s"
+    ],
+    "box": [
+      0,
+      154,
+      137,
+      233
+    ],
+    "size": [
+      37,
+      37
+    ],
+    "use": "perspective-foundation",
+    "note": "同场景无图标帧差分去除背景，保留原图标；阈值28，透明PNG；去除差分噪点及图标下方小于4px高的残余文字碎片；复用同一经典图标的高分辨率透明候选"
+  },
+  {
+    "file": "icon-network.png",
+    "source": [
+      "frames/ep05/s066_0102.jpg",
+      "raw/ep05.mp4 @ 101.000s"
+    ],
+    "box": [
+      0,
+      308,
+      137,
+      387
+    ],
+    "size": [
+      37,
+      37
+    ],
+    "use": "perspective-foundation",
+    "note": "同场景无图标帧差分去除背景，保留原图标；阈值28，透明PNG；去除差分噪点及图标下方小于4px高的残余文字碎片；复用同一经典图标的高分辨率透明候选"
+  },
+  {
+    "file": "icon-recycle.png",
+    "source": [
+      "frames/ep05/s066_0102.jpg",
+      "raw/ep05.mp4 @ 101.000s"
+    ],
+    "box": [
+      0,
+      461,
+      137,
+      540
+    ],
+    "size": [
+      37,
+      37
+    ],
+    "use": "perspective-foundation",
+    "note": "同场景无图标帧差分去除背景，保留原图标；阈值28，透明PNG；去除差分噪点及图标下方小于4px高的残余文字碎片；复用同一经典图标的高分辨率透明候选"
+  },
+  {
+    "file": "icon-ie.png",
+    "source": [
+      "frames/ep05/s066_0102.jpg",
+      "raw/ep05.mp4 @ 101.000s"
+    ],
+    "box": [
+      0,
+      615,
+      137,
+      694
+    ],
+    "size": [
+      37,
+      37
+    ],
+    "use": "perspective-foundation",
+    "note": "同场景无图标帧差分去除背景，保留原图标；阈值28，透明PNG；去除差分噪点及图标下方小于4px高的残余文字碎片；复用同一经典图标的高分辨率透明候选"
+  },
+  {
+    "file": "icon-qq.png",
+    "source": [
+      "frames/ep05/s066_0102.jpg",
+      "raw/ep05.mp4 @ 101.000s"
+    ],
+    "box": [
+      0,
+      769,
+      137,
+      848
+    ],
+    "size": [
+      37,
+      37
+    ],
+    "use": "perspective-foundation",
+    "note": "同场景无图标帧差分去除背景，保留原图标；阈值28，透明PNG；去除差分噪点及图标下方小于4px高的残余文字碎片；复用同一经典图标的高分辨率透明候选"
+  },
+  {
+    "file": "icon-music.png",
+    "source": "frames/ep01/s008_0009.jpg",
+    "box": [
+      14,
+      370,
+      42,
+      398
+    ],
+    "size": [
+      37,
+      37
+    ],
+    "use": "foundation-ui"
+  },
+  {
+    "file": "icon-download.png",
+    "source": [
+      "frames/ep05/s066_0102.jpg",
+      "raw/ep05.mp4 @ 101.000s"
+    ],
+    "box": [
+      0,
+      1230,
+      137,
+      1309
+    ],
+    "size": [
+      37,
+      37
+    ],
+    "use": "perspective-foundation",
+    "note": "同场景无图标帧差分去除背景，保留原图标；阈值28，透明PNG；去除差分噪点及图标下方小于4px高的残余文字碎片；复用同一经典图标的高分辨率透明候选"
+  },
+  {
+    "file": "icon-video.png",
+    "source": [
+      "frames/ep05/s066_0102.jpg",
+      "raw/ep05.mp4 @ 101.000s"
+    ],
+    "box": [
+      146,
+      154,
+      283,
+      233
+    ],
+    "size": [
+      37,
+      37
+    ],
+    "use": "perspective-foundation",
+    "note": "同场景无图标帧差分去除背景，保留原图标；阈值28，透明PNG；去除差分噪点及图标下方小于4px高的残余文字碎片；复用同一经典图标的高分辨率透明候选"
+  },
+  {
+    "file": "icon-wow.png",
+    "source": [
+      "frames/ep05/s066_0102.jpg",
+      "raw/ep05.mp4 @ 101.000s"
+    ],
+    "box": [
+      0,
+      922,
+      137,
+      1001
+    ],
+    "size": [
+      37,
+      37
+    ],
+    "use": "perspective-foundation",
+    "note": "同场景无图标帧差分去除背景，保留原图标；阈值28，透明PNG；去除差分噪点及图标下方小于4px高的残余文字碎片；复用同一经典图标的高分辨率透明候选"
+  },
+  {
+    "file": "icon-racing.png",
+    "source": [
+      "frames/ep05/s066_0102.jpg",
+      "raw/ep05.mp4 @ 101.000s"
+    ],
+    "box": [
+      146,
+      769,
+      283,
+      848
+    ],
+    "size": [
+      37,
+      37
+    ],
+    "use": "perspective-foundation",
+    "note": "同场景无图标帧差分去除背景，保留原图标；阈值28，透明PNG；去除差分噪点及图标下方小于4px高的残余文字碎片；复用同一经典图标的高分辨率透明候选"
+  },
+  {
+    "file": "icon-tv.png",
+    "source": [
+      "frames/ep05/s066_0102.jpg",
+      "raw/ep05.mp4 @ 101.000s"
+    ],
+    "box": [
+      146,
+      308,
+      283,
+      387
+    ],
+    "size": [
+      37,
+      37
+    ],
+    "use": "perspective-foundation",
+    "note": "同场景无图标帧差分去除背景，保留原图标；阈值28，透明PNG；去除差分噪点及图标下方小于4px高的残余文字碎片；复用同一经典图标的高分辨率透明候选"
+  },
+  {
+    "file": "icon-security.png",
+    "source": [
+      "frames/ep05/s066_0102.jpg",
+      "raw/ep05.mp4 @ 101.000s"
+    ],
+    "box": [
+      146,
+      461,
+      283,
+      540
+    ],
+    "size": [
+      37,
+      37
+    ],
+    "use": "perspective-foundation",
+    "note": "同场景无图标帧差分去除背景，保留原图标；阈值28，透明PNG；去除差分噪点及图标下方小于4px高的残余文字碎片；复用同一经典图标的高分辨率透明候选"
+  },
+  {
+    "file": "icon-folder.png",
+    "source": [
+      "frames/ep05/s066_0102.jpg",
+      "raw/ep05.mp4 @ 101.000s"
+    ],
+    "box": [
+      146,
+      922,
+      283,
+      1001
+    ],
+    "size": [
+      37,
+      37
+    ],
+    "use": "perspective-foundation",
+    "note": "同场景无图标帧差分去除背景，保留原图标；阈值28，透明PNG；去除差分噪点及图标下方小于4px高的残余文字碎片；复用同一经典图标的高分辨率透明候选"
+  },
+  {
+    "file": "icon-archive.png",
+    "source": "frames/ep01/s008_0009.jpg",
+    "box": [
+      71,
+      308,
+      99,
+      336
+    ],
+    "size": [
+      37,
+      37
+    ],
+    "use": "foundation-ui"
+  },
+  {
+    "file": "icon-text.png",
+    "source": [
+      "frames/ep05/s066_0102.jpg",
+      "raw/ep05.mp4 @ 101.000s"
+    ],
+    "box": [
+      146,
+      1076,
+      283,
+      1155
+    ],
+    "size": [
+      37,
+      37
+    ],
+    "use": "perspective-foundation",
+    "note": "同场景无图标帧差分去除背景，保留原图标；阈值28，透明PNG；去除差分噪点及图标下方小于4px高的残余文字碎片；复用同一经典图标的高分辨率透明候选"
+  },
+  {
+    "file": "icon-photo.png",
+    "source": "frames/ep01/s008_0009.jpg",
+    "box": [
+      128,
+      124,
+      156,
+      152
+    ],
+    "size": [
+      37,
+      37
+    ],
+    "use": "foundation-ui"
+  },
+  {
+    "file": "icon-broadband.png",
+    "source": [
+      "frames/ep05/s066_0102.jpg",
+      "raw/ep05.mp4 @ 101.000s"
+    ],
+    "box": [
+      146,
+      615,
+      283,
+      694
+    ],
+    "size": [
+      37,
+      37
+    ],
+    "use": "perspective-foundation",
+    "note": "同场景无图标帧差分去除背景，保留原图标；阈值28，透明PNG；去除差分噪点及图标下方小于4px高的残余文字碎片；复用同一经典图标的高分辨率透明候选"
+  },
+  {
+    "file": "avatar-xiaoyu.png",
+    "source": "frames/ep01/s039_0049.jpg",
+    "box": [
+      605,
+      133,
+      633,
+      165
+    ],
+    "size": [
+      36,
+      40
+    ],
+    "use": "foundation-ui"
+  },
+  {
+    "file": "avatar-self.png",
+    "source": "frames/ep01/s025_0034.jpg",
+    "box": [
+      354,
+      51,
+      417,
+      117
+    ],
+    "size": [
+      40,
+      42
+    ],
+    "use": "foundation-ui"
+  },
+  {
+    "file": "qq-login-banner.png",
+    "source": "frames/ep01/s019_0025.jpg",
+    "box": [
+      265,
+      194,
+      504,
+      231
+    ],
+    "size": [
+      319,
+      49
+    ],
+    "use": "foundation-ui"
+  },
+  {
+    "file": "show-female.png",
+    "source": "frames/ep01/s039_0049.jpg",
+    "box": [
+      334,
+      166,
+      425,
+      300
+    ],
+    "size": [
+      121,
+      179
+    ],
+    "use": "foundation-ui"
+  },
+  {
+    "file": "show-male.png",
+    "source": "frames/ep01/s039_0049.jpg",
+    "box": [
+      334,
+      319,
+      425,
+      380
+    ],
+    "size": [
+      121,
+      81
+    ],
+    "use": "foundation-ui"
+  },
+  {
+    "file": "avatar-akai_self.png",
+    "source": "frames/ep12/s379_0629.jpg",
+    "box": [
+      1443,
+      99,
+      1517,
+      173
+    ],
+    "size": [
+      40,
+      40
+    ],
+    "use": "perspective-foundation",
+    "note": "替换旧候选中被裁掉半边的头像；原候选文件未修改"
+  },
+  {
+    "file": "avatar-wuxian.png",
+    "source": "frames/ep07/s019_0019.jpg",
+    "box": [
+      579,
+      33,
+      609,
+      66
+    ],
+    "size": [
+      40,
+      40
+    ],
+    "use": "perspective-foundation",
+    "note": "第7期大神视角已目视确认的完整头像；保留原片颜色与离线灰度"
+  },
+  {
+    "file": "avatar-xiaofeixia.png",
+    "source": "frames/ep12/s379_0629.jpg",
+    "box": [
+      1504,
+      462,
+      1588,
+      541
+    ],
+    "size": [
+      40,
+      40
+    ],
+    "use": "perspective-foundation",
+    "note": "按原帧完整头像重裁；旧候选存在跨行截取或人物不匹配，源文件未修改"
+  },
+  {
+    "file": "avatar-ajie.png",
+    "source": "assets/desktop/avatars/ajie.png",
+    "use": "foundation-ui"
+  },
+  {
+    "file": "avatar-qianchang.png",
+    "source": "frames/ep12/s379_0629.jpg",
+    "box": [
+      1504,
+      289,
+      1588,
+      370
+    ],
+    "size": [
+      40,
+      40
+    ],
+    "use": "perspective-foundation",
+    "note": "按原帧完整头像重裁；旧候选存在跨行截取或人物不匹配，源文件未修改"
+  },
+  {
+    "file": "avatar-mutou.png",
+    "source": "frames/ep12/s379_0629.jpg",
+    "box": [
+      1504,
+      376,
+      1588,
+      455
+    ],
+    "size": [
+      40,
+      40
+    ],
+    "use": "perspective-foundation",
+    "note": "按原帧完整头像重裁；旧候选存在跨行截取或人物不匹配，源文件未修改"
+  },
+  {
+    "file": "emoji_A.png",
+    "source": "assets/ui/icons/emoji_A.png",
+    "use": "foundation-ui"
+  },
+  {
+    "file": "emoji_clock.png",
+    "source": "assets/ui/icons/emoji_clock.png",
+    "use": "foundation-ui"
+  },
+  {
+    "file": "emoji_image.png",
+    "source": "assets/ui/icons/emoji_image.png",
+    "use": "foundation-ui"
+  },
+  {
+    "file": "emoji_note.png",
+    "source": "assets/ui/icons/emoji_note.png",
+    "use": "foundation-ui"
+  },
+  {
+    "file": "emoji_smiley.png",
+    "source": "assets/ui/icons/emoji_smiley.png",
+    "use": "foundation-ui"
+  },
+  {
+    "file": "fusion-pixel-12px-monospaced-zh_hans.ttf",
+    "source": "assets/fonts/fusion-pixel-12px-monospaced-zh_hans.ttf",
+    "use": "font-reference"
+  },
+  {
+    "file": "WenQuanYi-Bitmap-Song-12px.ttf",
+    "source": "assets/fonts/WenQuanYi-Bitmap-Song-12px.ttf",
+    "use": "font-reference"
+  },
+  {
+    "file": "LICENSE-FusionPixel-OFL.txt",
+    "source": "assets/fonts/LICENSE-FusionPixel-OFL.txt",
+    "use": "font-reference"
+  },
+  {
+    "file": "LICENSE-WQY-BitmapSong.txt",
+    "source": "assets/fonts/LICENSE-WQY-BitmapSong.txt",
+    "use": "font-reference"
+  },
+  {
+    "file": "wallpaper-akai.png",
+    "source": "raw/ep05.mp4 @ 101.000s",
+    "size": [
+      1024,
+      768
+    ],
+    "use": "perspective-foundation",
+    "note": "完整桌面加载前原帧，无图标，无鼠标修补"
+  },
+  {
+    "file": "wallpaper-wuxian.png",
+    "source": "raw/ep07.mp4 @ 8.800s",
+    "box": null,
+    "size": [
+      1024,
+      768
+    ],
+    "use": "perspective-foundation",
+    "note": "任务栏和桌面图标加载前的完整原帧，无鼠标，无拼补，无背景延展"
+  },
+  {
+    "file": "icon-firefox.png",
+    "source": [
+      "frames/ep07/s009_0009.jpg",
+      "raw/ep07.mp4 @ 9.000s"
+    ],
+    "box": [
+      0,
+      123,
+      55,
+      155
+    ],
+    "size": [
+      37,
+      37
+    ],
+    "use": "perspective-foundation",
+    "note": "同场景无图标帧差分去底；透明PNG；去除差分噪点及图标下方小于4px高的残余文字碎片；复用同一经典图标的高分辨率透明候选"
+  },
+  {
+    "file": "icon-putty.png",
+    "source": [
+      "frames/ep07/s009_0009.jpg",
+      "raw/ep07.mp4 @ 9.000s"
+    ],
+    "box": [
+      0,
+      184,
+      55,
+      216
+    ],
+    "size": [
+      37,
+      37
+    ],
+    "use": "perspective-foundation",
+    "note": "同场景无图标帧差分去底；透明PNG；去除差分噪点及图标下方小于4px高的残余文字碎片；复用同一经典图标的高分辨率透明候选"
+  },
+  {
+    "file": "avatar-songjianyue.png",
+    "source": "frames/ep12/s379_0629.jpg",
+    "size": [
+      40,
+      40
+    ],
+    "use": "perspective-foundation",
+    "note": {
+      "box": [
+        1505,
+        660,
+        1588,
+        743
+      ]
+    }
+  },
+  {
+    "file": "icon-excel.png",
+    "source": "assets/ui/reference/ep09_s520_excel.png",
+    "size": [
+      37,
+      37
+    ],
+    "use": "perspective-foundation",
+    "note": {
+      "box": [
+        6,
+        8,
+        37,
+        37
+      ]
+    }
+  },
+  {
+    "file": "desktop-akai-documents.png",
+    "source": [
+      "frames/ep05/s066_0102.jpg",
+      "raw/ep05.mp4 @ 101.000s"
+    ],
+    "box": [
+      0,
+      0,
+      137,
+      79
+    ],
+    "size": [
+      37,
+      37
+    ],
+    "use": "perspective-foundation",
+    "note": "同场景无图标帧差分去除背景，保留原图标；阈值28，透明PNG；去除差分噪点及图标下方小于4px高的残余文字碎片"
+  },
+  {
+    "file": "desktop-akai-computer.png",
+    "source": [
+      "frames/ep05/s066_0102.jpg",
+      "raw/ep05.mp4 @ 101.000s"
+    ],
+    "box": [
+      0,
+      154,
+      137,
+      233
+    ],
+    "size": [
+      37,
+      37
+    ],
+    "use": "perspective-foundation",
+    "note": "同场景无图标帧差分去除背景，保留原图标；阈值28，透明PNG；去除差分噪点及图标下方小于4px高的残余文字碎片"
+  },
+  {
+    "file": "desktop-akai-network.png",
+    "source": [
+      "frames/ep05/s066_0102.jpg",
+      "raw/ep05.mp4 @ 101.000s"
+    ],
+    "box": [
+      0,
+      308,
+      137,
+      387
+    ],
+    "size": [
+      37,
+      37
+    ],
+    "use": "perspective-foundation",
+    "note": "同场景无图标帧差分去除背景，保留原图标；阈值28，透明PNG；去除差分噪点及图标下方小于4px高的残余文字碎片"
+  },
+  {
+    "file": "desktop-akai-recycle.png",
+    "source": [
+      "frames/ep05/s066_0102.jpg",
+      "raw/ep05.mp4 @ 101.000s"
+    ],
+    "box": [
+      0,
+      461,
+      137,
+      540
+    ],
+    "size": [
+      37,
+      37
+    ],
+    "use": "perspective-foundation",
+    "note": "同场景无图标帧差分去除背景，保留原图标；阈值28，透明PNG；去除差分噪点及图标下方小于4px高的残余文字碎片"
+  },
+  {
+    "file": "desktop-akai-ie.png",
+    "source": [
+      "frames/ep05/s066_0102.jpg",
+      "raw/ep05.mp4 @ 101.000s"
+    ],
+    "box": [
+      0,
+      615,
+      137,
+      694
+    ],
+    "size": [
+      37,
+      37
+    ],
+    "use": "perspective-foundation",
+    "note": "同场景无图标帧差分去除背景，保留原图标；阈值28，透明PNG；去除差分噪点及图标下方小于4px高的残余文字碎片"
+  },
+  {
+    "file": "desktop-akai-qq.png",
+    "source": [
+      "frames/ep05/s066_0102.jpg",
+      "raw/ep05.mp4 @ 101.000s"
+    ],
+    "box": [
+      0,
+      769,
+      137,
+      848
+    ],
+    "size": [
+      37,
+      37
+    ],
+    "use": "perspective-foundation",
+    "note": "同场景无图标帧差分去除背景，保留原图标；阈值28，透明PNG；去除差分噪点及图标下方小于4px高的残余文字碎片"
+  },
+  {
+    "file": "desktop-akai-wow.png",
+    "source": [
+      "frames/ep05/s066_0102.jpg",
+      "raw/ep05.mp4 @ 101.000s"
+    ],
+    "box": [
+      0,
+      922,
+      137,
+      1001
+    ],
+    "size": [
+      37,
+      37
+    ],
+    "use": "perspective-foundation",
+    "note": "同场景无图标帧差分去除背景，保留原图标；阈值28，透明PNG；去除差分噪点及图标下方小于4px高的残余文字碎片"
+  },
+  {
+    "file": "desktop-akai-voice.png",
+    "source": [
+      "frames/ep05/s066_0102.jpg",
+      "raw/ep05.mp4 @ 101.000s"
+    ],
+    "box": [
+      0,
+      1076,
+      137,
+      1155
+    ],
+    "size": [
+      37,
+      37
+    ],
+    "use": "perspective-foundation",
+    "note": "同场景无图标帧差分去除背景，保留原图标；阈值28，透明PNG；去除差分噪点及图标下方小于4px高的残余文字碎片"
+  },
+  {
+    "file": "desktop-akai-download.png",
+    "source": [
+      "frames/ep05/s066_0102.jpg",
+      "raw/ep05.mp4 @ 101.000s"
+    ],
+    "box": [
+      0,
+      1230,
+      137,
+      1309
+    ],
+    "size": [
+      37,
+      37
+    ],
+    "use": "perspective-foundation",
+    "note": "同场景无图标帧差分去除背景，保留原图标；阈值28，透明PNG；去除差分噪点及图标下方小于4px高的残余文字碎片"
+  },
+  {
+    "file": "desktop-akai-music.png",
+    "source": [
+      "frames/ep05/s066_0102.jpg",
+      "raw/ep05.mp4 @ 101.000s"
+    ],
+    "box": [
+      146,
+      0,
+      283,
+      79
+    ],
+    "size": [
+      37,
+      37
+    ],
+    "use": "perspective-foundation",
+    "note": "同场景无图标帧差分去除背景，保留原图标；阈值28，透明PNG；去除差分噪点及图标下方小于4px高的残余文字碎片"
+  },
+  {
+    "file": "desktop-akai-video.png",
+    "source": [
+      "frames/ep05/s066_0102.jpg",
+      "raw/ep05.mp4 @ 101.000s"
+    ],
+    "box": [
+      146,
+      154,
+      283,
+      233
+    ],
+    "size": [
+      37,
+      37
+    ],
+    "use": "perspective-foundation",
+    "note": "同场景无图标帧差分去除背景，保留原图标；阈值28，透明PNG；去除差分噪点及图标下方小于4px高的残余文字碎片"
+  },
+  {
+    "file": "desktop-akai-tv.png",
+    "source": [
+      "frames/ep05/s066_0102.jpg",
+      "raw/ep05.mp4 @ 101.000s"
+    ],
+    "box": [
+      146,
+      308,
+      283,
+      387
+    ],
+    "size": [
+      37,
+      37
+    ],
+    "use": "perspective-foundation",
+    "note": "同场景无图标帧差分去除背景，保留原图标；阈值28，透明PNG；去除差分噪点及图标下方小于4px高的残余文字碎片"
+  },
+  {
+    "file": "desktop-akai-security.png",
+    "source": [
+      "frames/ep05/s066_0102.jpg",
+      "raw/ep05.mp4 @ 101.000s"
+    ],
+    "box": [
+      146,
+      461,
+      283,
+      540
+    ],
+    "size": [
+      37,
+      37
+    ],
+    "use": "perspective-foundation",
+    "note": "同场景无图标帧差分去除背景，保留原图标；阈值28，透明PNG；去除差分噪点及图标下方小于4px高的残余文字碎片"
+  },
+  {
+    "file": "desktop-akai-broadband.png",
+    "source": [
+      "frames/ep05/s066_0102.jpg",
+      "raw/ep05.mp4 @ 101.000s"
+    ],
+    "box": [
+      146,
+      615,
+      283,
+      694
+    ],
+    "size": [
+      37,
+      37
+    ],
+    "use": "perspective-foundation",
+    "note": "同场景无图标帧差分去除背景，保留原图标；阈值28，透明PNG；去除差分噪点及图标下方小于4px高的残余文字碎片"
+  },
+  {
+    "file": "desktop-akai-racing.png",
+    "source": [
+      "frames/ep05/s066_0102.jpg",
+      "raw/ep05.mp4 @ 101.000s"
+    ],
+    "box": [
+      146,
+      769,
+      283,
+      848
+    ],
+    "size": [
+      37,
+      37
+    ],
+    "use": "perspective-foundation",
+    "note": "同场景无图标帧差分去除背景，保留原图标；阈值28，透明PNG；去除差分噪点及图标下方小于4px高的残余文字碎片"
+  },
+  {
+    "file": "desktop-akai-tools.png",
+    "source": [
+      "frames/ep05/s066_0102.jpg",
+      "raw/ep05.mp4 @ 101.000s"
+    ],
+    "box": [
+      146,
+      922,
+      283,
+      1001
+    ],
+    "size": [
+      37,
+      37
+    ],
+    "use": "perspective-foundation",
+    "note": "同场景无图标帧差分去除背景，保留原图标；阈值28，透明PNG；去除差分噪点及图标下方小于4px高的残余文字碎片"
+  },
+  {
+    "file": "desktop-akai-macro.png",
+    "source": [
+      "frames/ep05/s066_0102.jpg",
+      "raw/ep05.mp4 @ 101.000s"
+    ],
+    "box": [
+      146,
+      1076,
+      283,
+      1155
+    ],
+    "size": [
+      37,
+      37
+    ],
+    "use": "perspective-foundation",
+    "note": "同场景无图标帧差分去除背景，保留原图标；阈值28，透明PNG；去除差分噪点及图标下方小于4px高的残余文字碎片"
+  },
+  {
+    "file": "desktop-akai-schedule.png",
+    "source": [
+      "frames/ep05/s066_0102.jpg",
+      "raw/ep05.mp4 @ 101.000s"
+    ],
+    "box": [
+      146,
+      1230,
+      283,
+      1309
+    ],
+    "size": [
+      37,
+      37
+    ],
+    "use": "perspective-foundation",
+    "note": "同场景无图标帧差分去除背景，保留原图标；阈值28，透明PNG；去除差分噪点及图标下方小于4px高的残余文字碎片"
+  },
+  {
+    "file": "desktop-wuxian-computer.png",
+    "source": [
+      "frames/ep07/s009_0009.jpg",
+      "raw/ep07.mp4 @ 9.000s"
+    ],
+    "box": [
+      0,
+      0,
+      55,
+      32
+    ],
+    "size": [
+      37,
+      37
+    ],
+    "use": "perspective-foundation",
+    "note": "同场景无图标帧差分去底；透明PNG；去除差分噪点及图标下方小于4px高的残余文字碎片"
+  },
+  {
+    "file": "desktop-wuxian-recycle.png",
+    "source": [
+      "frames/ep07/s009_0009.jpg",
+      "raw/ep07.mp4 @ 9.000s"
+    ],
+    "box": [
+      0,
+      62,
+      55,
+      94
+    ],
+    "size": [
+      37,
+      37
+    ],
+    "use": "perspective-foundation",
+    "note": "同场景无图标帧差分去底；透明PNG；去除差分噪点及图标下方小于4px高的残余文字碎片"
+  },
+  {
+    "file": "desktop-wuxian-firefox.png",
+    "source": [
+      "frames/ep07/s009_0009.jpg",
+      "raw/ep07.mp4 @ 9.000s"
+    ],
+    "box": [
+      0,
+      123,
+      55,
+      155
+    ],
+    "size": [
+      37,
+      37
+    ],
+    "use": "perspective-foundation",
+    "note": "同场景无图标帧差分去底；透明PNG；去除差分噪点及图标下方小于4px高的残余文字碎片"
+  },
+  {
+    "file": "desktop-wuxian-putty.png",
+    "source": [
+      "frames/ep07/s009_0009.jpg",
+      "raw/ep07.mp4 @ 9.000s"
+    ],
+    "box": [
+      0,
+      184,
+      55,
+      216
+    ],
+    "size": [
+      37,
+      37
+    ],
+    "use": "perspective-foundation",
+    "note": "同场景无图标帧差分去底；透明PNG；去除差分噪点及图标下方小于4px高的残余文字碎片"
+  },
+  {
+    "file": "desktop-wuxian-broadband.png",
+    "source": [
+      "frames/ep07/s009_0009.jpg",
+      "raw/ep07.mp4 @ 9.000s"
+    ],
+    "box": [
+      0,
+      246,
+      55,
+      278
+    ],
+    "size": [
+      37,
+      37
+    ],
+    "use": "perspective-foundation",
+    "note": "同场景无图标帧差分去底；透明PNG；去除差分噪点及图标下方小于4px高的残余文字碎片"
+  },
+  {
+    "file": "desktop-wuxian-tools.png",
+    "source": [
+      "frames/ep07/s009_0009.jpg",
+      "raw/ep07.mp4 @ 9.000s"
+    ],
+    "box": [
+      0,
+      308,
+      55,
+      340
+    ],
+    "size": [
+      37,
+      37
+    ],
+    "use": "perspective-foundation",
+    "note": "同场景无图标帧差分去底；透明PNG；去除差分噪点及图标下方小于4px高的残余文字碎片"
+  },
+  {
+    "file": "desktop-wuxian-qq.png",
+    "source": [
+      "frames/ep07/s011_0011.jpg",
+      "raw/ep07.mp4 @ 9.000s"
+    ],
+    "box": [
+      0,
+      369,
+      55,
+      401
+    ],
+    "size": [
+      37,
+      37
+    ],
+    "use": "perspective-foundation",
+    "note": "同场景无图标帧差分去底；透明PNG；去除差分噪点及图标下方小于4px高的残余文字碎片"
+  },
+  {
+    "file": "spider-felt.png",
+    "source": "assets/ui/reference/ep11_s266_spider.png",
+    "box": [
+      1050,
+      760,
+      1178,
+      888
+    ],
+    "size": [
+      128,
+      128
+    ],
+    "use": "spider-foundation"
+  },
+  {
+    "file": "spider-back.png",
+    "source": "assets/ui/reference/ep11_s266_spider.png",
+    "box": [
+      282,
+      238,
+      423,
+      433
+    ],
+    "size": [
+      74,
+      103
+    ],
+    "use": "spider-foundation"
+  },
+  {
+    "file": "avatar-linux.png",
+    "source": "frames/ep07/s020_0020.jpg",
+    "box": [
+      424,
+      218,
+      488,
+      282
+    ],
+    "size": [
+      40,
+      40
+    ],
+    "use": "perspective-foundation",
+    "note": "第7期大神视角已目视确认的完整头像；保留原片颜色与离线灰度"
+  },
+  {
+    "file": "avatar-xianyu.png",
+    "source": "frames/ep07/s020_0020.jpg",
+    "box": [
+      424,
+      293,
+      488,
+      357
+    ],
+    "size": [
+      40,
+      40
+    ],
+    "use": "perspective-foundation",
+    "note": "第7期大神视角已目视确认的完整头像；保留原片颜色与离线灰度"
+  },
+  {
+    "file": "avatar-aben.png",
+    "source": "frames/ep07/s020_0020.jpg",
+    "box": [
+      424,
+      439,
+      488,
+      503
+    ],
+    "size": [
+      40,
+      40
+    ],
+    "use": "perspective-foundation",
+    "note": "第7期大神视角已目视确认的完整头像；保留原片颜色与离线灰度"
+  },
+  {
+    "file": "photo-ep04_01_person_at_crt.png",
+    "source": [
+      "assets/photos/ep04_01_person_at_crt.png",
+      "frames/ep04/s121_0149.jpg"
+    ],
+    "size": [
+      1785,
+      1340
+    ],
+    "use": "preparation-photo",
+    "note": "从原片查看器画面裁出的运行副本；原始照片文件名及JPEG字节不可由画面恢复。",
+    "sha256": "def87217ec2df774faba539ceb2f1bf8757c5076eff904dc73ff31fc9741a08a"
+  },
+  {
+    "file": "photo-ep05_01_chenzhiqiang_clean.png",
+    "source": [
+      "assets/photos/ep05_01_chenzhiqiang_clean.png",
+      "frames/ep05/s590_0743.jpg"
+    ],
+    "size": [
+      752,
+      1058
+    ],
+    "use": "preparation-photo",
+    "note": "从原片查看器画面裁出的运行副本；原始照片文件名及JPEG字节不可由画面恢复。",
+    "sha256": "0848bd52c178b4ea8effe184e48aedcfa5e3d3f504e5a1f40c9c639ff83f9522"
+  },
+  {
+    "file": "photo-ep05_02_chenzhiqiang_clean_b.png",
+    "source": [
+      "assets/photos/ep05_02_chenzhiqiang_clean_b.png",
+      "frames/ep05/s591_0745.jpg"
+    ],
+    "size": [
+      755,
+      1061
+    ],
+    "use": "preparation-photo",
+    "note": "从原片查看器画面裁出的运行副本；原始照片文件名及JPEG字节不可由画面恢复。",
+    "sha256": "2a16feec7b4a67c3d6e8d1334c6f5f148d4e3a272414e70e63f5ee293d6b5e73"
+  },
+  {
+    "file": "photo-ep05_03_chenzhiqiang_blur.png",
+    "source": [
+      "assets/photos/ep05_03_chenzhiqiang_blur.png",
+      "frames/ep05/s582_0732.jpg"
+    ],
+    "size": [
+      770,
+      1032
+    ],
+    "use": "preparation-photo",
+    "note": "从原片查看器画面裁出的运行副本；原始照片文件名及JPEG字节不可由画面恢复。",
+    "sha256": "f9d06847e92d1522c2500f626e44b6861a33f1d89cfc615b4ac2d27f32252005"
+  },
+  {
+    "file": "photo-ep05_04_chenzhiqiang_blur_b.png",
+    "source": [
+      "assets/photos/ep05_04_chenzhiqiang_blur_b.png",
+      "frames/ep05/s595_0749.jpg"
+    ],
+    "size": [
+      816,
+      1094
+    ],
+    "use": "preparation-photo",
+    "note": "从原片查看器画面裁出的运行副本；原始照片文件名及JPEG字节不可由画面恢复。",
+    "sha256": "5221a80152d4a745fe20d928e01db0aded489ea287bfdf42ef2b986ab0255942"
+  },
+  {
+    "file": "photo-ep11_01_chenzhiqiang_blur_a.png",
+    "source": [
+      "assets/photos/ep11_01_chenzhiqiang_blur_a.png",
+      "frames/ep11/s040_0052.jpg"
+    ],
+    "size": [
+      728,
+      974
+    ],
+    "use": "preparation-photo",
+    "note": "从原片查看器画面裁出的运行副本；原始照片文件名及JPEG字节不可由画面恢复。 此帧带鼠标。",
+    "sha256": "c944f65c848b6e7b84005f079d09ab3ac7e8e9c3a116a98b15cb913fd75ba5de"
+  },
+  {
+    "file": "photo-ep11_02_chenzhiqiang_blur_b.png",
+    "source": [
+      "assets/photos/ep11_02_chenzhiqiang_blur_b.png",
+      "frames/ep11/s047_0059.jpg"
+    ],
+    "size": [
+      727,
+      974
+    ],
+    "use": "preparation-photo",
+    "note": "从原片查看器画面裁出的运行副本；原始照片文件名及JPEG字节不可由画面恢复。",
+    "sha256": "bea1eb62af7d6258b861c624a0220850ad4d28df2b572aa3a26a47ca56a45aa6"
+  },
+  {
+    "file": "photo-ep11_03_street_a.png",
+    "source": [
+      "assets/photos/ep11_03_street_a.png",
+      "frames/ep11/s398_0608.jpg"
+    ],
+    "size": [
+      1564,
+      1174
+    ],
+    "use": "preparation-photo",
+    "note": "从原片查看器画面裁出的运行副本；原始照片文件名及JPEG字节不可由画面恢复。",
+    "sha256": "4c58377b837b74ad6d736f97dcc25599b82a5530e2e7b416516e46a37695db7b"
+  },
+  {
+    "file": "photo-ep11_04_street_b.png",
+    "source": [
+      "assets/photos/ep11_04_street_b.png",
+      "frames/ep11/s406_0622.jpg"
+    ],
+    "size": [
+      1564,
+      1174
+    ],
+    "use": "preparation-photo",
+    "note": "从原片查看器画面裁出的运行副本；原始照片文件名及JPEG字节不可由画面恢复。",
+    "sha256": "bb54cce1444a3c0d181c40045a1ca0b2f004e323d4cb3563688e839415a2abaa"
+  },
+  {
+    "file": "photo-ep11_05_shop.png",
+    "source": [
+      "assets/photos/ep11_05_shop.png",
+      "frames/ep11/s415_0638.jpg"
+    ],
+    "size": [
+      1564,
+      1174
+    ],
+    "use": "preparation-photo",
+    "note": "从原片查看器画面裁出的运行副本；原始照片文件名及JPEG字节不可由画面恢复。",
+    "sha256": "46af301be44d0a6cb08d884958905f39d458700f927dc1c4a4d11fb83451ab29"
+  },
+  {
+    "file": "photo-ep11_06_poster_wall.png",
+    "source": [
+      "assets/photos/ep11_06_poster_wall.png",
+      "frames/ep11/s426_0655.jpg"
+    ],
+    "size": [
+      1564,
+      1174
+    ],
+    "use": "preparation-photo",
+    "note": "从原片查看器画面裁出的运行副本；原始照片文件名及JPEG字节不可由画面恢复。",
+    "sha256": "076173d9d08feb2627e47dc52fe56fd6ab93ebfe868542fe9e795a0a02d5f1bb"
+  },
+  {
+    "file": "photo-ep11_07_stone_bridge.png",
+    "source": [
+      "assets/photos/ep11_07_stone_bridge.png",
+      "frames/ep11/s437_0671.jpg"
+    ],
+    "size": [
+      1564,
+      1174
+    ],
+    "use": "preparation-photo",
+    "note": "从原片查看器画面裁出的运行副本；原始照片文件名及JPEG字节不可由画面恢复。",
+    "sha256": "ef41ca9a8d725cd2b641e478c2d600cdb1a6964fe7566d04e72f7de628764711"
+  },
+  {
+    "file": "photo-ep11_08_street_c.png",
+    "source": [
+      "assets/photos/ep11_08_street_c.png",
+      "frames/ep11/s448_0689.jpg"
+    ],
+    "size": [
+      1564,
+      1174
+    ],
+    "use": "preparation-photo",
+    "note": "从原片查看器画面裁出的运行副本；原始照片文件名及JPEG字节不可由画面恢复。",
+    "sha256": "822d451af2ec702dc874cadb3cf0f1a4417feadde70ad30e67e0c8ce953beef3"
+  },
+  {
+    "file": "photo-ep12_manuscript.png",
+    "source": [
+      "assets/photos/ep12_manuscript.png",
+      "frames/ep12/s143_0216.jpg"
+    ],
+    "size": [
+      1642,
+      1232
+    ],
+    "use": "preparation-photo",
+    "note": "从原片查看器画面裁出的运行副本；原始照片文件名及JPEG字节不可由画面恢复。",
+    "sha256": "6b3f414c3e125367a56889f9bcf3e1316bcf11848bc0affac75e56aa51db628a"
+  },
+  {
+    "file": "photo-ep14_01_waiting_room.png",
+    "source": [
+      "assets/photos/ep14_01_waiting_room.png",
+      "frames/ep14/s058_0080.jpg"
+    ],
+    "size": [
+      1202,
+      902
+    ],
+    "use": "preparation-photo",
+    "note": "从原片查看器画面裁出的运行副本；原始照片文件名及JPEG字节不可由画面恢复。",
+    "sha256": "c21e1f36308d476cf4aa7b5c2af3deaf7920d7defdad9eb153c356d514f42f54"
+  },
+  {
+    "file": "photo-ep14_02_map_1984.png",
+    "source": [
+      "assets/photos/ep14_02_map_1984.png",
+      "frames/ep14/s072_0099.jpg"
+    ],
+    "size": [
+      1202,
+      901
+    ],
+    "use": "preparation-photo",
+    "note": "从原片查看器画面裁出的运行副本；原始照片文件名及JPEG字节不可由画面恢复。",
+    "sha256": "7306933269e57568afa8fd9e163d7143a528f4cdd4432f6cff4ec7264e49c1ec"
+  },
+  {
+    "file": "photo-ep14_03_street_a.png",
+    "source": [
+      "assets/photos/ep14_03_street_a.png",
+      "frames/ep14/s079_0110.jpg"
+    ],
+    "size": [
+      1202,
+      901
+    ],
+    "use": "preparation-photo",
+    "note": "从原片查看器画面裁出的运行副本；原始照片文件名及JPEG字节不可由画面恢复。",
+    "sha256": "440ad99430db59650a703488812fc7787f094ae6ef33afa56672f6b3acfed173"
+  },
+  {
+    "file": "photo-ep14_04_kitchen_a.png",
+    "source": [
+      "assets/photos/ep14_04_kitchen_a.png",
+      "frames/ep14/s088_0126.jpg"
+    ],
+    "size": [
+      1202,
+      902
+    ],
+    "use": "preparation-photo",
+    "note": "从原片查看器画面裁出的运行副本；原始照片文件名及JPEG字节不可由画面恢复。",
+    "sha256": "a5baf2052619c98fd3d82b70ad78b3787d13fc547deedfc838cf1ac11bb8326c"
+  },
+  {
+    "file": "photo-ep14_05_kitchen_b.png",
+    "source": [
+      "assets/photos/ep14_05_kitchen_b.png",
+      "frames/ep14/s092_0132.jpg"
+    ],
+    "size": [
+      1202,
+      902
+    ],
+    "use": "preparation-photo",
+    "note": "从原片查看器画面裁出的运行副本；原始照片文件名及JPEG字节不可由画面恢复。",
+    "sha256": "622d8e307e0ff6081f63d1a9b78ce3b221190dac48667538923df7fc9baaab55"
+  },
+  {
+    "file": "photo-ep14_06_poster_zhou_runkang.png",
+    "source": [
+      "assets/photos/ep14_06_poster_zhou_runkang.png",
+      "frames/ep14/s137_0196.jpg"
+    ],
+    "size": [
+      1202,
+      901
+    ],
+    "use": "preparation-photo",
+    "note": "从原片查看器画面裁出的运行副本；原始照片文件名及JPEG字节不可由画面恢复。",
+    "sha256": "59716b5cac6a66bc4870ab74031d90f7616ebe1e17c7a3338bb8525c40931443"
+  },
+  {
+    "file": "photo-ep14_07_posters_pair_a.png",
+    "source": [
+      "assets/photos/ep14_07_posters_pair_a.png",
+      "frames/ep14/s154_0219.jpg"
+    ],
+    "size": [
+      1202,
+      902
+    ],
+    "use": "preparation-photo",
+    "note": "从原片查看器画面裁出的运行副本；原始照片文件名及JPEG字节不可由画面恢复。",
+    "sha256": "9c2d28ce435d37d6e97470ce442c0ed2374c391fcc8ad45ab1623961105ea28e"
+  },
+  {
+    "file": "photo-ep14_08_posters_triple_a.png",
+    "source": [
+      "assets/photos/ep14_08_posters_triple_a.png",
+      "frames/ep14/s162_0227.jpg"
+    ],
+    "size": [
+      1202,
+      902
+    ],
+    "use": "preparation-photo",
+    "note": "从原片查看器画面裁出的运行副本；原始照片文件名及JPEG字节不可由画面恢复。",
+    "sha256": "3810d047721e9b8548f5a7f068587697fa175bdfc75466940c983b0016533abd"
+  },
+  {
+    "file": "photo-ep14_09_posters_pair_b.png",
+    "source": [
+      "assets/photos/ep14_09_posters_pair_b.png",
+      "frames/ep14/s169_0235.jpg"
+    ],
+    "size": [
+      1202,
+      902
+    ],
+    "use": "preparation-photo",
+    "note": "从原片查看器画面裁出的运行副本；原始照片文件名及JPEG字节不可由画面恢复。",
+    "sha256": "85867ef459f362f46b34fff65f68703e2dd8425bbe6efceaf0cf8fd92986e45f"
+  },
+  {
+    "file": "photo-ep14_10_poster_wall.png",
+    "source": [
+      "assets/photos/ep14_10_poster_wall.png",
+      "frames/ep14/s176_0243.jpg"
+    ],
+    "size": [
+      1202,
+      901
+    ],
+    "use": "preparation-photo",
+    "note": "从原片查看器画面裁出的运行副本；原始照片文件名及JPEG字节不可由画面恢复。",
+    "sha256": "8c8586d5283d358d5fa74a38897b07c08a305770dd576b12f913a4ef5bb40b31"
+  },
+  {
+    "file": "photo-ep14_11_inn_room.png",
+    "source": [
+      "assets/photos/ep14_11_inn_room.png",
+      "frames/ep14/s203_0287.jpg"
+    ],
+    "size": [
+      1202,
+      902
+    ],
+    "use": "preparation-photo",
+    "note": "从原片查看器画面裁出的运行副本；原始照片文件名及JPEG字节不可由画面恢复。",
+    "sha256": "a94509841d8b930ba2c3959bf251e32d5594ab5a48f75aa7bc44cee6380489b3"
+  },
+  {
+    "file": "photo-ep14_12_footprints.png",
+    "source": [
+      "assets/photos/ep14_12_footprints.png",
+      "frames/ep14/s226_0336.jpg"
+    ],
+    "size": [
+      1202,
+      902
+    ],
+    "use": "preparation-photo",
+    "note": "从原片查看器画面裁出的运行副本；原始照片文件名及JPEG字节不可由画面恢复。",
+    "sha256": "d196001003a23f50a3e203a3788d29b37111dc847142cf9066757f5226bfc935"
+  },
+  {
+    "file": "photo-ep14_13_street_b.png",
+    "source": [
+      "assets/photos/ep14_13_street_b.png",
+      "frames/ep14/s266_0387.jpg"
+    ],
+    "size": [
+      1202,
+      901
+    ],
+    "use": "preparation-photo",
+    "note": "从原片查看器画面裁出的运行副本；原始照片文件名及JPEG字节不可由画面恢复。",
+    "sha256": "fa9d562ed198c53666eebd5741ab0ffbeda0b8860a23444384c9500fe6c2521a"
+  },
+  {
+    "file": "photo-ep14_14_posters_pair_c.png",
+    "source": [
+      "assets/photos/ep14_14_posters_pair_c.png",
+      "frames/ep14/s321_0470.jpg"
+    ],
+    "size": [
+      1202,
+      902
+    ],
+    "use": "preparation-photo",
+    "note": "从原片查看器画面裁出的运行副本；原始照片文件名及JPEG字节不可由画面恢复。",
+    "sha256": "ac69763d0946615b663e16c48c27d97f9f54c86e7964aacadb1ebc1d1d6a0f77"
+  },
+  {
+    "file": "photo-ep14_15_posters_triple_b.png",
+    "source": [
+      "assets/photos/ep14_15_posters_triple_b.png",
+      "frames/ep14/s343_0495.jpg"
+    ],
+    "size": [
+      1202,
+      902
+    ],
+    "use": "preparation-photo",
+    "note": "从原片查看器画面裁出的运行副本；原始照片文件名及JPEG字节不可由画面恢复。",
+    "sha256": "a7fbe803e18b638d66f0631ab1e64dbf5e99ca34d901f3828edd261336540983"
+  },
+  {
+    "file": "photo-ep14_16_posters_pair_d.png",
+    "source": [
+      "assets/photos/ep14_16_posters_pair_d.png",
+      "frames/ep14/s369_0525.jpg"
+    ],
+    "size": [
+      1202,
+      902
+    ],
+    "use": "preparation-photo",
+    "note": "从原片查看器画面裁出的运行副本；原始照片文件名及JPEG字节不可由画面恢复。",
+    "sha256": "943dacb34c035d1f2d9ae3c726938ce28661dd6509430b7677c2f8aa2e42dca6"
+  },
+  {
+    "file": "photo-ep11-poster-receiving.png",
+    "source": "frames/ep11/s478_0734.jpg",
+    "box": [
+      295,
+      532,
+      790,
+      900
+    ],
+    "size": [
+      495,
+      368
+    ],
+    "use": "preparation-photo",
+    "note": "原片收到的上部图像和下部灰色区域；接收态，非完整原图。",
+    "sha256": "ea65af3586b1269886f7f541c9f7e85420b8251b1b66bc56fc0ad2dba627df5f"
+  },
+  {
+    "file": "fragment-ep03-msg-jinfuzong-1514.png",
+    "source": "assets/ep03/msg_jinfuzong_1514.png",
+    "box": [
+      0,
+      0,
+      576,
+      160
+    ],
+    "size": [
+      576,
+      160
+    ],
+    "use": "preparation-fragment",
+    "note": "素材定位总表 §3.2 既有裁图的逐字节运行副本；仅作局部参照，不替代整窗交互。该消息在ep03场景关联帧中出现，现有PNG的精确像素取样可由ep04开头承接帧裁144×40并最近邻放大4倍重建；不把ep03/s417误记为该PNG的裁框来源，也不猜完整明文。",
+    "sha256": "fdac0331315d892b29ad4862b160d889187ca14f514b0e924dd15e1042cd014a",
+    "sourceSha256": "fdac0331315d892b29ad4862b160d889187ca14f514b0e924dd15e1042cd014a",
+    "operation": "byte-copy",
+    "documentedFrame": "frames/ep04/s007_0008.jpg",
+    "documentedFrameCrop": [
+      474,
+      576,
+      618,
+      616
+    ],
+    "documentedFrameSize": [
+      1920,
+      1440
+    ],
+    "documentedFrameSha256": "1b852215309699002dcb2e52a3083685a2c1304e6622e4bffc2026d68d042801",
+    "reconstructionTransform": "crop 144×40; nearest-neighbor 4× to 576×160; RGB exact"
+  },
+  {
+    "file": "fragment-ep05-chenzhiqiang-normal.png",
+    "source": "assets/ep05/chenzhiqiang_normal.png",
+    "box": [
+      0,
+      0,
+      770,
+      1029
+    ],
+    "size": [
+      770,
+      1029
+    ],
+    "use": "preparation-fragment",
+    "note": "素材定位总表 §3.2 既有裁图的逐字节运行副本；仅作局部参照，不替代整窗交互。照片区域参照，供与 photos 版本比较后择一；不是独立恢复的原始照片。 原帧裁剪坐标见 documentedFrameCrop。",
+    "sha256": "d61b9d034256938232a0dbe502bc9bc86ab9445be32009c77e217cbecb9f374c",
+    "sourceSha256": "d61b9d034256938232a0dbe502bc9bc86ab9445be32009c77e217cbecb9f374c",
+    "operation": "byte-copy",
+    "documentedFrame": "frames/ep05/s582_0732.jpg",
+    "documentedFrameCrop": [
+      56,
+      141,
+      826,
+      1170
+    ]
+  },
+  {
+    "file": "fragment-ep05-chenzhiqiang-normal-zoom.png",
+    "source": "assets/ep05/chenzhiqiang_normal_zoom.png",
+    "box": [
+      0,
+      0,
+      797,
+      1064
+    ],
+    "size": [
+      797,
+      1064
+    ],
+    "use": "preparation-fragment",
+    "note": "素材定位总表 §3.2 既有裁图的逐字节运行副本；仅作局部参照，不替代整窗交互。放大状态参照，不当独立照片，不推断动画。 原帧裁剪坐标见 documentedFrameCrop。",
+    "sha256": "dc06360093c3f14df6d5851a7512022de9e6182c0e32776f0019becc8d03a967",
+    "sourceSha256": "dc06360093c3f14df6d5851a7512022de9e6182c0e32776f0019becc8d03a967",
+    "operation": "byte-copy",
+    "documentedFrame": "frames/ep05/s594_0748.jpg",
+    "documentedFrameCrop": [
+      9,
+      114,
+      806,
+      1178
+    ]
+  },
+  {
+    "file": "fragment-ep05-chenzhiqiang2-distorted.png",
+    "source": "assets/ep05/chenzhiqiang2_distorted.png",
+    "box": [
+      0,
+      0,
+      770,
+      1030
+    ],
+    "size": [
+      770,
+      1030
+    ],
+    "use": "preparation-fragment",
+    "note": "素材定位总表 §3.2 既有裁图的逐字节运行副本；仅作局部参照，不替代整窗交互。异常照片候选，按原样保留，不推断真实图像处理算法。 原帧裁剪坐标见 documentedFrameCrop。",
+    "sha256": "09cd51e49d1116d65e9ff3f1c06ad7d9ac1c42d023cc0d7aa48b3d141b72cc32",
+    "sourceSha256": "09cd51e49d1116d65e9ff3f1c06ad7d9ac1c42d023cc0d7aa48b3d141b72cc32",
+    "operation": "byte-copy",
+    "documentedFrame": "frames/ep05/s582_0732.jpg",
+    "documentedFrameCrop": [
+      930,
+      141,
+      1700,
+      1171
+    ]
+  },
+  {
+    "file": "fragment-ep05-chenzhiqiang2-distorted-zoom.png",
+    "source": "assets/ep05/chenzhiqiang2_distorted_zoom.png",
+    "box": [
+      0,
+      0,
+      798,
+      1064
+    ],
+    "size": [
+      798,
+      1064
+    ],
+    "use": "preparation-fragment",
+    "note": "素材定位总表 §3.2 既有裁图的逐字节运行副本；仅作局部参照，不替代整窗交互。异常图放大参照，不凭它推断动画。 原帧裁剪坐标见 documentedFrameCrop。",
+    "sha256": "c31eb6f1739e08a496cd5f533e0f16aeb97ce67934af9a1e3d7aae10ec5b1c16",
+    "sourceSha256": "c31eb6f1739e08a496cd5f533e0f16aeb97ce67934af9a1e3d7aae10ec5b1c16",
+    "operation": "byte-copy",
+    "documentedFrame": "frames/ep05/s594_0748.jpg",
+    "documentedFrameCrop": [
+      911,
+      114,
+      1709,
+      1178
+    ]
+  },
+  {
+    "file": "fragment-ep05-notice-box-gb2312.png",
+    "source": "assets/ep05/notice_box_gb2312.png",
+    "box": [
+      0,
+      0,
+      1165,
+      220
+    ],
+    "size": [
+      1165,
+      220
+    ],
+    "use": "preparation-fragment",
+    "note": "素材定位总表 §3.2 既有裁图的逐字节运行副本；仅作局部参照，不替代整窗交互。快照说明框的局部状态参照，不能替代浏览器交互。 原帧裁剪坐标见 documentedFrameCrop。",
+    "sha256": "5e73a6b7f7303987ca2831622b54681b0796b3d013231dce690711409b0efacb",
+    "sourceSha256": "5e73a6b7f7303987ca2831622b54681b0796b3d013231dce690711409b0efacb",
+    "operation": "byte-copy",
+    "documentedFrame": "frames/ep05/s539_0677.jpg",
+    "documentedFrameCrop": [
+      50,
+      285,
+      1215,
+      505
+    ]
+  },
+  {
+    "file": "fragment-ep05-notice-box-utf8.png",
+    "source": "assets/ep05/notice_box_utf8.png",
+    "box": [
+      0,
+      0,
+      1165,
+      220
+    ],
+    "size": [
+      1165,
+      220
+    ],
+    "use": "preparation-fragment",
+    "note": "素材定位总表 §3.2 既有裁图的逐字节运行副本；仅作局部参照，不替代整窗交互。同一说明框的另一编码显示状态；不声称字节可逆。 原帧裁剪坐标见 documentedFrameCrop。",
+    "sha256": "27057fb887c2547a6b6e0c9bfaaabf8e9e0f16e23d3b0396b7a3b6cce8d6c987",
+    "sourceSha256": "27057fb887c2547a6b6e0c9bfaaabf8e9e0f16e23d3b0396b7a3b6cce8d6c987",
+    "operation": "byte-copy",
+    "documentedFrame": "frames/ep05/s542_0681.jpg",
+    "documentedFrameCrop": [
+      50,
+      285,
+      1215,
+      505
+    ]
+  },
+  {
+    "file": "fragment-ep05-url-gb2312.png",
+    "source": "assets/ep05/url_gb2312.png",
+    "box": [
+      0,
+      0,
+      502,
+      34
+    ],
+    "size": [
+      502,
+      34
+    ],
+    "use": "preparation-fragment",
+    "note": "素材定位总表 §3.2 既有裁图的逐字节运行副本；仅作局部参照，不替代整窗交互。无法可靠转写的 URL 局部候选；不创建链接，不连接域名。 原帧裁剪坐标见 documentedFrameCrop。",
+    "sha256": "e69c213dabe801bffab354279de7237c4099bacb7dbda6cefefc19f2b63aaeeb",
+    "sourceSha256": "e69c213dabe801bffab354279de7237c4099bacb7dbda6cefefc19f2b63aaeeb",
+    "operation": "byte-copy",
+    "documentedFrame": "frames/ep05/s539_0677.jpg",
+    "documentedFrameCrop": [
+      125,
+      316,
+      627,
+      350
+    ]
+  },
+  {
+    "file": "fragment-ep05-url-utf8.png",
+    "source": "assets/ep05/url_utf8.png",
+    "box": [
+      0,
+      0,
+      605,
+      38
+    ],
+    "size": [
+      605,
+      38
+    ],
+    "use": "preparation-fragment",
+    "note": "素材定位总表 §3.2 既有裁图的逐字节运行副本；仅作局部参照，不替代整窗交互。同一 URL 的另一编码态；不能承诺字节可逆，不创建链接。 原帧裁剪坐标见 documentedFrameCrop。",
+    "sha256": "c49c7d6df9fa50a0b1be8bbb57c4e1d37d0acd73c21904c3ec671033d2dd3b4c",
+    "sourceSha256": "c49c7d6df9fa50a0b1be8bbb57c4e1d37d0acd73c21904c3ec671033d2dd3b4c",
+    "operation": "byte-copy",
+    "documentedFrame": "frames/ep05/s542_0681.jpg",
+    "documentedFrameCrop": [
+      169,
+      328,
+      774,
+      366
+    ]
+  },
+  {
+    "file": "fragment-ep13-msg-140236-akai.png",
+    "source": "assets/ep13/msg_140236_akai.png",
+    "box": [
+      0,
+      0,
+      75,
+      26
+    ],
+    "size": [
+      75,
+      26
+    ],
+    "use": "preparation-fragment",
+    "note": "素材定位总表 §3.2 既有裁图的逐字节运行副本；仅作局部参照，不替代整窗交互。消息字形参照；IE可读对应为卧槽，裁图不代表原生字体已恢复。像素精确取样为s109_0184 crop [305,573,380,599]，RGB逐像素匹配、未缩放；s091_0155是关联消息/明文参照，不是该PNG的精确裁框。",
+    "sha256": "581b13d313f4258b9789569687efef96084e3be733bdc328318e85a8c337bc77",
+    "sourceSha256": "581b13d313f4258b9789569687efef96084e3be733bdc328318e85a8c337bc77",
+    "operation": "byte-copy",
+    "documentedFrame": "frames/ep13/s109_0184.jpg",
+    "documentedFrameCrop": [
+      305,
+      573,
+      380,
+      599
+    ],
+    "documentedFrameSize": [
+      1920,
+      1440
+    ],
+    "documentedFrameSha256": "f1c5a8733fe2f74efb92682f42870b7071327225043582d9ac1c29250630e174",
+    "reconstructionTransform": "crop-only; RGB exact; no scaling"
+  },
+  {
+    "file": "fragment-ep13-msg-140247-akai.png",
+    "source": "assets/ep13/msg_140247_akai.png",
+    "box": [
+      0,
+      0,
+      547,
+      56
+    ],
+    "size": [
+      547,
+      56
+    ],
+    "use": "preparation-fragment",
+    "note": "素材定位总表 §3.2 既有裁图的逐字节运行副本；仅作局部参照，不替代整窗交互。与直接明文对应另核，不用通用codec替换裁图。像素精确取样为s109_0184 crop [305,641,852,697]，RGB逐像素匹配、未缩放；s099_0168是关联消息/明文参照，不是该PNG的精确裁框。",
+    "sha256": "d38c3a1c8b9d7db86faa23b32ac1bce671ab6afd979f32179db22b98f1088943",
+    "sourceSha256": "d38c3a1c8b9d7db86faa23b32ac1bce671ab6afd979f32179db22b98f1088943",
+    "operation": "byte-copy",
+    "documentedFrame": "frames/ep13/s109_0184.jpg",
+    "documentedFrameCrop": [
+      305,
+      641,
+      852,
+      697
+    ],
+    "documentedFrameSize": [
+      1920,
+      1440
+    ],
+    "documentedFrameSha256": "f1c5a8733fe2f74efb92682f42870b7071327225043582d9ac1c29250630e174",
+    "reconstructionTransform": "crop-only; RGB exact; no scaling"
+  },
+  {
+    "file": "fragment-ep13-msg-140301-akai.png",
+    "source": "assets/ep13/msg_140301_akai.png",
+    "box": [
+      0,
+      0,
+      895,
+      93
+    ],
+    "size": [
+      895,
+      93
+    ],
+    "use": "preparation-fragment",
+    "note": "素材定位总表 §3.2 既有裁图的逐字节运行副本；仅作局部参照，不替代整窗交互。既有消息乱码取样；s103_0176 crop [285,809,1180,902]与现有PNG RGB逐像素匹配，未缩放。",
+    "sha256": "892612fc6fa6327f70064965d5ad19ce177da09a3fd65fe538b6ed6f916176f0",
+    "sourceSha256": "892612fc6fa6327f70064965d5ad19ce177da09a3fd65fe538b6ed6f916176f0",
+    "operation": "byte-copy",
+    "documentedFrame": "frames/ep13/s103_0176.jpg",
+    "documentedFrameCrop": [
+      285,
+      809,
+      1180,
+      902
+    ],
+    "documentedFrameSize": [
+      1920,
+      1440
+    ],
+    "documentedFrameSha256": "2f0e535858043f1be43fb838684b3442b040477586da80df330319c5ad2ceece",
+    "reconstructionTransform": "crop-only; RGB exact; no scaling"
+  },
+  {
+    "file": "fragment-ep13-msg-140950-wuxian.png",
+    "source": "assets/ep13/msg_140950_wuxian.png",
+    "box": [
+      0,
+      0,
+      615,
+      43
+    ],
+    "size": [
+      615,
+      43
+    ],
+    "use": "preparation-fragment",
+    "note": "素材定位总表 §3.2 既有裁图的逐字节运行副本；仅作局部参照，不替代整窗交互。反向发送测试的既有字形取样；s141_0228 crop [285,747,900,790]与现有PNG RGB逐像素匹配，未缩放。",
+    "sha256": "69d83bb90da5bb9bbdbcceabdff4d7ac360cd53c321d3c325d0c5070a944671f",
+    "sourceSha256": "69d83bb90da5bb9bbdbcceabdff4d7ac360cd53c321d3c325d0c5070a944671f",
+    "operation": "byte-copy",
+    "documentedFrame": "frames/ep13/s141_0228.jpg",
+    "documentedFrameCrop": [
+      285,
+      747,
+      900,
+      790
+    ],
+    "documentedFrameSize": [
+      1920,
+      1440
+    ],
+    "documentedFrameSha256": "2822f118cdd96b6e71d289470d00b0be199a35491801d8880e934b83b0e0dd63",
+    "reconstructionTransform": "crop-only; RGB exact; no scaling"
+  },
+  {
+    "file": "fragment-ep13-msg-140955-akai.png",
+    "source": "assets/ep13/msg_140955_akai.png",
+    "box": [
+      0,
+      0,
+      775,
+      59
+    ],
+    "size": [
+      775,
+      59
+    ],
+    "use": "preparation-fragment",
+    "note": "素材定位总表 §3.2 既有裁图的逐字节运行副本；仅作局部参照，不替代整窗交互。测试回复的既有字形取样；s141_0228 crop [285,856,1060,915]与现有PNG RGB逐像素匹配，未缩放。",
+    "sha256": "b82be2bf48b4a4efdcda343c53ae8a5a0f5b52d55a57da1d6ce8c8c1a404996c",
+    "sourceSha256": "b82be2bf48b4a4efdcda343c53ae8a5a0f5b52d55a57da1d6ce8c8c1a404996c",
+    "operation": "byte-copy",
+    "documentedFrame": "frames/ep13/s141_0228.jpg",
+    "documentedFrameCrop": [
+      285,
+      856,
+      1060,
+      915
+    ],
+    "documentedFrameSize": [
+      1920,
+      1440
+    ],
+    "documentedFrameSha256": "2822f118cdd96b6e71d289470d00b0be199a35491801d8880e934b83b0e0dd63",
+    "reconstructionTransform": "crop-only; RGB exact; no scaling"
+  },
+  {
+    "file": "fragment-ep13-transcoder-queue-143716.png",
+    "source": "frames/ep13/s276_0398.jpg",
+    "box": [
+      1281,
+      282,
+      1826,
+      472
+    ],
+    "size": [
+      545,
+      190
+    ],
+    "use": "preparation-fragment",
+    "note": "只裁输入正文五行，保留原排版18/18/18/18/6共78格和第8/13/48格菱形问号；没有上下工具栏或结果框。原画面空白处的鼠标/插入光标未修补。仅作可展开字形参照，不替代输入输出交互。生僻字Unicode、替换前字节和3755码表仍未知；不是codec生成结果。",
+    "sha256": "5a985be58112de85052bca35124c4d51a258dad792cb8626aa26fe8479867c5f",
+    "sourceSha256": "dc33c7292a1b56607c7f3f419b0f4a3f89f52eff8e80e676752e0063fd1f8d02",
+    "operation": "crop-only"
+  },
+  {
+    "file": "fragment-ep14-transcoder-queue-143716.png",
+    "source": "frames/ep14/s243_0356.jpg",
+    "box": [
+      1218,
+      288,
+      1806,
+      492
+    ],
+    "size": [
+      588,
+      204
+    ],
+    "use": "preparation-fragment",
+    "note": "只裁输入正文五行，保留原排版18/18/18/18/6共78格和第8/13/48格菱形问号；没有上下工具栏或结果框。原画面空白处的鼠标/插入光标未修补。仅作可展开字形参照，不替代输入输出交互。生僻字Unicode、替换前字节和3755码表仍未知；不是codec生成结果。",
+    "sha256": "2b8bf254fea85a0eaf9f91b8f57e354899696e7688a8d98ce06d93081c36776a",
+    "sourceSha256": "b6082eda6cc760bacc9c7470eb23ef6f9962e6b9a57c05695755d7cb763936c6",
+    "operation": "crop-only"
+  },
+  {
+    "file": "fragment-ep01-tieba-help-floor10-tail.png",
+    "source": "frames/ep01/s185_0234.jpg",
+    "box": [
+      291,
+      424,
+      611,
+      442
+    ],
+    "size": [
+      320,
+      18
+    ],
+    "use": "preparation-fragment",
+    "note": "求助帖10楼可读前缀“我知道他们都在哪里，他们都在”之后的手打乱码原始字形；局部正文，不由codec反造，网页前缀仍可选DOM。",
+    "sha256": "24e993296df5f8fa995c6b9e21edd17064a03d92b11b2d9aff794b617b898bfd",
+    "sourceSha256": "faa5d6253d3f9c3947d8c970db80fd96f3bd480d185716059589eacc466e3fbb",
+    "operation": "crop-only"
+  },
+  {
+    "file": "fragment-ep14-qzone-suyu-mood-1120.png",
+    "source": "frames/ep14/s290_0430.jpg",
+    "box": [
+      810,
+      1016,
+      1766,
+      1144
+    ],
+    "size": [
+      956,
+      128
+    ],
+    "use": "preparation-fragment",
+    "note": "苏雨空间2008-11-20 23:12两行心情的原始乱码字形；仅心情正文，不含整页或时间，不猜Unicode，日期与导航仍DOM。",
+    "sha256": "a1a9b7e676104de192f7ef730135f1bf586ce3085329a3caea6125f5076dfb98",
+    "sourceSha256": "ce51a3c467d1b32d44deeb233be901b45e5cfb361791c2149128d910d5358c2c",
+    "operation": "crop-only"
+  },
+  {
+    "file": "fragment-ep14-qzone-suyu-subtitle.png",
+    "source": "frames/ep14/s290_0430.jpg",
+    "box": [
+      333,
+      599,
+      474,
+      651
+    ],
+    "size": [
+      141,
+      52
+    ],
+    "use": "preparation-fragment",
+    "note": "粉色空间副标题的三字乱码原始字形；不由明文或codec反造。",
+    "sha256": "6a31ba14a2afdd2e51c236db549ce0406be223207e31e6a89d291d926742fe28",
+    "sourceSha256": "ce51a3c467d1b32d44deeb233be901b45e5cfb361791c2149128d910d5358c2c",
+    "operation": "crop-only"
+  },
+  {
+    "file": "fragment-ep05-photo-change-before.png",
+    "source": "frames/ep05/s596_0750.jpg",
+    "box": [
+      0,
+      94,
+      798,
+      1211
+    ],
+    "size": [
+      798,
+      1117
+    ],
+    "use": "preparation-fragment",
+    "note": "眼、鼻、嘴仍为变化前状态。 左缘已被原镜头裁断，仅保留可见照片区域；没有用另一张照片补边。仅裁照片、不含标题栏或工具栏，不缩放、不修补原画面鼠标。镜头倍率也在变化，取样不是对齐后的原始照片或复原的变形算法。",
+    "sha256": "1d65bf5b62fb145a7c9f7511fede7377d715b994d2e375190e6f40501080f718",
+    "sourceSha256": "8d44de72e54ce1ce0513b2eb7420ec2b0d6c8610c2abcb96dd06ac947b5be578",
+    "operation": "crop-only"
+  },
+  {
+    "file": "fragment-ep05-photo-change-eyes.png",
+    "source": "frames/ep05/s597_0751.jpg",
+    "box": [
+      0,
+      84,
+      796,
+      1225
+    ],
+    "size": [
+      796,
+      1141
+    ],
+    "use": "preparation-fragment",
+    "note": "眼部出现竖向条纹，鼻、嘴仍可辨。 左缘已被原镜头裁断，仅保留可见照片区域；没有用另一张照片补边。仅裁照片、不含标题栏或工具栏，不缩放、不修补原画面鼠标。镜头倍率也在变化，取样不是对齐后的原始照片或复原的变形算法。",
+    "sha256": "5a66c007859adbf3666ce437e9146180c4a59c39f680dd349bf0965a7371949b",
+    "sourceSha256": "0cbd42bfd50f4f639222b9369d26cee5ac58ec16ec0666493251644caf5656af",
+    "operation": "crop-only"
+  },
+  {
+    "file": "fragment-ep05-photo-change-nose.png",
+    "source": "frames/ep05/s598_0752.jpg",
+    "box": [
+      0,
+      76,
+      796,
+      1239
+    ],
+    "size": [
+      796,
+      1163
+    ],
+    "use": "preparation-fragment",
+    "note": "眼部条纹加重，鼻梁开始模糊。 左缘已被原镜头裁断，仅保留可见照片区域；没有用另一张照片补边。仅裁照片、不含标题栏或工具栏，不缩放、不修补原画面鼠标。镜头倍率也在变化，取样不是对齐后的原始照片或复原的变形算法。",
+    "sha256": "351b913a24f1b01addd899ee569d92fac633d14b14f8b854194e227d512f8df1",
+    "sourceSha256": "4322e0dd38007a99d9c3e581b62df428ad60243b8edf08899d44ad105529b44e",
+    "operation": "crop-only"
+  },
+  {
+    "file": "fragment-ep05-photo-change-mouth.png",
+    "source": "frames/ep05/s599_0753.jpg",
+    "box": [
+      0,
+      68,
+      796,
+      1249
+    ],
+    "size": [
+      796,
+      1181
+    ],
+    "use": "preparation-fragment",
+    "note": "鼻、嘴均已模糊，与右侧异常照片接近。 左缘已被原镜头裁断，仅保留可见照片区域；没有用另一张照片补边。仅裁照片、不含标题栏或工具栏，不缩放、不修补原画面鼠标。镜头倍率也在变化，取样不是对齐后的原始照片或复原的变形算法。",
+    "sha256": "a46fd5a290d5b3346ecad2f98ebd012e59752c9f63c5f0fcd3e2381428626f7c",
+    "sourceSha256": "ab5e81139e503c92c24df0646f26e540c14dddef39b4a5fedd6d0f955787b5e0",
+    "operation": "crop-only"
+  },
+  {
+    "file": "fragment-ep05-photo-change-final.png",
+    "source": "frames/ep05/s600_0754.jpg",
+    "box": [
+      0,
+      66,
+      796,
+      1251
+    ],
+    "size": [
+      796,
+      1185
+    ],
+    "use": "preparation-fragment",
+    "note": "左侧最后可见的异常状态；不补齐画面左缘之外的照片。 左缘已被原镜头裁断，仅保留可见照片区域；没有用另一张照片补边。仅裁照片、不含标题栏或工具栏，不缩放、不修补原画面鼠标。镜头倍率也在变化，取样不是对齐后的原始照片或复原的变形算法。",
+    "sha256": "77f2fc51a44e4d232186a4587982292114e637ea5d94a1b52de2b25e5faf7dac",
+    "sourceSha256": "171615767b11e9c3f74b98a78d4c5e46d8268b0c5fe5ea879bc9a84fc2033892",
+    "operation": "crop-only"
+  },
+  {
+    "file": "fragment-ep05-photo-change-reference.png",
+    "source": "frames/ep05/s596_0750.jpg",
+    "box": [
+      918,
+      94,
+      1747,
+      1211
+    ],
+    "size": [
+      829,
+      1117
+    ],
+    "use": "preparation-fragment",
+    "note": "取变化前时刻右侧已经异常的照片；预览中始终保持此取样。 固定参照独立于左侧状态，不随播放替换。仅裁照片、不含标题栏或工具栏，不缩放、不修补原画面鼠标。镜头倍率也在变化，取样不是对齐后的原始照片或复原的变形算法。",
+    "sha256": "e4d93f52b7f7435c4e167d6201118b7d3683fc0bd6287ac473cf638b9adc662d",
+    "sourceSha256": "8d44de72e54ce1ce0513b2eb7420ec2b0d6c8610c2abcb96dd06ac947b5be578",
+    "operation": "crop-only"
+  },
+  {
+    "file": "fragment-ep12-dictionary-wu-glyph.png",
+    "source": "frames/ep12/s023_0033.jpg",
+    "box": [
+      148,
+      178,
+      442,
+      473
+    ],
+    "size": [
+      294,
+      295
+    ],
+    "use": "preparation-fragment",
+    "note": "原片雨部大字字头及田字格；不能唯一核定Unicode，保留原字形，不用现代字典字头替换。",
+    "sha256": "0d3e09f2e330f2067c4a1d60d643246f2ac9cb7be55f0c85fa4d1be429a895b9",
+    "sourceSha256": "09986c86aee1dcc57c37f8c3adbb9f54916a26b217b3f2377cf7a3344ba6233f",
+    "operation": "crop-only"
+  },
+  {
+    "file": "fragment-ep12-dictionary-wu-pronunciation.png",
+    "source": "frames/ep12/s023_0033.jpg",
+    "box": [
+      651,
+      184,
+      930,
+      251
+    ],
+    "size": [
+      279,
+      67
+    ],
+    "use": "preparation-fragment",
+    "note": "原片两组拼音及调号局部；第二调号无法唯一确定，不按现代字典修正或生成。",
+    "sha256": "dc5fba13408cc09d8f911e76ecd0e343fcc3c6a3e73df5954a0faccbc3a0307b",
+    "sourceSha256": "09986c86aee1dcc57c37f8c3adbb9f54916a26b217b3f2377cf7a3344ba6233f",
+    "operation": "crop-only"
+  },
+  {
+    "file": "fragment-ep12-dictionary-wu-classical.png",
+    "source": "frames/ep12/s023_0033.jpg",
+    "box": [
+      143,
+      884,
+      1474,
+      950
+    ],
+    "size": [
+      1331,
+      66
+    ],
+    "use": "preparation-fragment",
+    "note": "《说文解字》解释原行含生僻字与声旁，仅作字形参照；可读段落继续用可选DOM，不由图片替代整页交互。",
+    "sha256": "0e97a76d7122187cec0f423ab9e5afa09dcfb810c52718f424ad46357757acbc",
+    "sourceSha256": "09986c86aee1dcc57c37f8c3adbb9f54916a26b217b3f2377cf7a3344ba6233f",
+    "operation": "crop-only"
+  },
+  {
+    "file": "nickname-akai-prefix.png",
+    "source": "assets/glyphs/akai_prefix2.png",
+    "box": [
+      12,
+      28,
+      184,
+      120
+    ],
+    "size": [
+      172,
+      92
+    ],
+    "use": "qq-nickname",
+    "note": "以既有局部字形PNG的可见笔画提取透明蒙版，去除背景并保留源前景色；没有用字体或Unicode重画。原PNG放大倍率、具体原帧及原始裁框未登记。displaySize和baseline为12px昵称的运行适配值，仍需在界面核对，不冒称原片逐像素尺寸。原始PNG不变。",
+    "sha256": "89f8c860974bcac104c3442e07f0d7b57e40590c18278cb1f9878c8366d20e97",
+    "sourceSha256": "b57c434f1762ee0923c5390b9c985c97b9fb4c5b85b28420522c1956edd47143",
+    "operation": "source-alpha-matte",
+    "alphaMatte": {
+      "background": [
+        124,
+        210,
+        254
+      ],
+      "foreground": [
+        0,
+        65,
+        107
+      ],
+      "noiseFloor": 0.08,
+      "formula": "clamp((dot(background-pixel,background-foreground)/dot(background-foreground,background-foreground)-0.08)/0.92,0,1)"
+    },
+    "displaySize": [
+      22,
+      12
+    ],
+    "baseline": {
+      "fontSize": 12,
+      "lineHeight": 16,
+      "lineBaseline": 12,
+      "verticalAlign": -2
+    }
+  },
+  {
+    "file": "nickname-qianchang-prefix.png",
+    "source": "assets/glyphs/qianchang_prefix.png",
+    "box": [
+      8,
+      132,
+      116,
+      160
+    ],
+    "size": [
+      108,
+      28
+    ],
+    "use": "qq-nickname",
+    "note": "以既有局部字形PNG的可见笔画提取透明蒙版，去除背景并保留源前景色；没有用字体或Unicode重画。原PNG放大倍率、具体原帧及原始裁框未登记。displaySize和baseline为12px昵称的运行适配值，仍需在界面核对，不冒称原片逐像素尺寸。原始PNG不变。",
+    "sha256": "8c6e3b87a7009035a0ce68a6320c46192a176fc08fec307dbf30734d5160c693",
+    "sourceSha256": "27ec6e1ef8496001b8a694b746eb5debfd7f38aa94a3f60c127bc76a1703bc66",
+    "operation": "source-alpha-matte",
+    "alphaMatte": {
+      "background": [
+        253,
+        255,
+        254
+      ],
+      "foreground": [
+        122,
+        126,
+        125
+      ],
+      "noiseFloor": 0.08,
+      "formula": "clamp((dot(background-pixel,background-foreground)/dot(background-foreground,background-foreground)-0.08)/0.92,0,1)"
+    },
+    "displaySize": [
+      14,
+      4
+    ],
+    "baseline": {
+      "fontSize": 12,
+      "lineHeight": 16,
+      "lineBaseline": 12,
+      "verticalAlign": -1
+    }
+  },
+  {
+    "file": "nickname-xiaoyu-prefix.png",
+    "source": "assets/glyphs/xiaoyu_prefix.png",
+    "box": [
+      12,
+      16,
+      88,
+      64
+    ],
+    "size": [
+      76,
+      48
+    ],
+    "use": "qq-nickname",
+    "note": "以既有局部字形PNG的可见笔画提取透明蒙版，去除背景并保留源前景色；没有用字体或Unicode重画。原PNG放大倍率、具体原帧及原始裁框未登记。displaySize和baseline为12px昵称的运行适配值，仍需在界面核对，不冒称原片逐像素尺寸。原始PNG不变。",
+    "sha256": "93e06e4a72ed63b52c494a96db614a56aa7587205afcc2958a6674df2d05f859",
+    "sourceSha256": "a9c5193a570dc02c014b1556e9925c7f1d47f35a145d28d1b4757aba264e9137",
+    "operation": "source-alpha-matte",
+    "alphaMatte": {
+      "background": [
+        255,
+        255,
+        255
+      ],
+      "foreground": [
+        39,
+        35,
+        112
+      ],
+      "noiseFloor": 0.08,
+      "formula": "clamp((dot(background-pixel,background-foreground)/dot(background-foreground,background-foreground)-0.08)/0.92,0,1)"
+    },
+    "displaySize": [
+      10,
+      6
+    ],
+    "baseline": {
+      "fontSize": 12,
+      "lineHeight": 16,
+      "lineBaseline": 12,
+      "verticalAlign": 2
+    }
+  },
+  {
+    "file": "nickname-xiaoyu-suffix.png",
+    "source": "assets/glyphs/xiaoyu_suffix.png",
+    "box": [
+      12,
+      0,
+      72,
+      80
+    ],
+    "size": [
+      60,
+      80
+    ],
+    "use": "qq-nickname",
+    "note": "以既有局部字形PNG的可见笔画提取透明蒙版，去除背景并保留源前景色；没有用字体或Unicode重画。原PNG放大倍率、具体原帧及原始裁框未登记。displaySize和baseline为12px昵称的运行适配值，仍需在界面核对，不冒称原片逐像素尺寸。原始PNG不变。",
+    "sha256": "d19dd6bb0e7d637b670406cf63fe1ed6d5bec2cebd366a0184fc013c484a0f83",
+    "sourceSha256": "96fa1f9f7a2b1d4dad89f0a3defad8cb1d240373c31c1d5be2268adbc5bbbcd6",
+    "operation": "source-alpha-matte",
+    "alphaMatte": {
+      "background": [
+        255,
+        254,
+        254
+      ],
+      "foreground": [
+        34,
+        27,
+        116
+      ],
+      "noiseFloor": 0.08,
+      "formula": "clamp((dot(background-pixel,background-foreground)/dot(background-foreground,background-foreground)-0.08)/0.92,0,1)"
+    },
+    "displaySize": [
+      8,
+      11
+    ],
+    "baseline": {
+      "fontSize": 12,
+      "lineHeight": 16,
+      "lineBaseline": 12,
+      "verticalAlign": 0
+    }
+  },
+  {
+    "file": "nickname-yemao-prefix.png",
+    "source": "assets/glyphs/yemao_prefix.png",
+    "box": [
+      12,
+      0,
+      76,
+      76
+    ],
+    "size": [
+      64,
+      76
+    ],
+    "use": "qq-nickname",
+    "note": "以既有局部字形PNG的可见笔画提取透明蒙版，去除背景并保留源前景色；没有用字体或Unicode重画。原PNG放大倍率、具体原帧及原始裁框未登记。displaySize和baseline为12px昵称的运行适配值，仍需在界面核对，不冒称原片逐像素尺寸。原始PNG不变。",
+    "sha256": "880d4be426fba374e1657d2c972469204a5014931e471f4c1d5e240b62871358",
+    "sourceSha256": "32aa5d707c9416b0ec7c7fee0814f1d803a347ea386792336cbbb8a812a12599",
+    "operation": "source-alpha-matte",
+    "alphaMatte": {
+      "background": [
+        255,
+        255,
+        254
+      ],
+      "foreground": [
+        62,
+        110,
+        89
+      ],
+      "noiseFloor": 0.08,
+      "formula": "clamp((dot(background-pixel,background-foreground)/dot(background-foreground,background-foreground)-0.08)/0.92,0,1)"
+    },
+    "displaySize": [
+      9,
+      11
+    ],
+    "baseline": {
+      "fontSize": 12,
+      "lineHeight": 16,
+      "lineBaseline": 12,
+      "verticalAlign": 0
+    }
+  },
+  {
+    "file": "nickname-yemao-suffix.png",
+    "source": "assets/glyphs/yemao_suffix.png",
+    "box": [
+      8,
+      0,
+      52,
+      36
+    ],
+    "size": [
+      44,
+      36
+    ],
+    "use": "qq-nickname",
+    "note": "以既有局部字形PNG的可见笔画提取透明蒙版，去除背景并保留源前景色；没有用字体或Unicode重画。原PNG放大倍率、具体原帧及原始裁框未登记。displaySize和baseline为12px昵称的运行适配值，仍需在界面核对，不冒称原片逐像素尺寸。原始PNG不变。",
+    "sha256": "22b337098ff302d2922c84d173bd398d82e98270e378c8c33a468d69af953192",
+    "sourceSha256": "3da462f4fa26b25944d0e4440711e9c43a059eb03d499d6916894b3ab314f0b2",
+    "operation": "source-alpha-matte",
+    "alphaMatte": {
+      "background": [
+        255,
+        255,
+        255
+      ],
+      "foreground": [
+        73,
+        113,
+        103
+      ],
+      "noiseFloor": 0.08,
+      "formula": "clamp((dot(background-pixel,background-foreground)/dot(background-foreground,background-foreground)-0.08)/0.92,0,1)"
+    },
+    "displaySize": [
+      6,
+      5
+    ],
+    "baseline": {
+      "fontSize": 12,
+      "lineHeight": 16,
+      "lineBaseline": 12,
+      "verticalAlign": 4
+    }
+  },
+  {
+    "file": "qq-avatar-xiaoyu-brown-title.png",
+    "source": "frames/ep01/s230_0290.jpg",
+    "box": [
+      81,
+      86,
+      95,
+      100
+    ],
+    "size": [
+      14,
+      14
+    ],
+    "use": "qq-appearance",
+    "note": "标题栏小图保持棕发；同帧固定条与列表为黑发/灰黑态。保留原生低分辨率，不补像素。",
+    "sha256": "71c7f049ec2507f2da89988df1fb56d2753204de6c6d183a99e7663d7c1d23c0",
+    "sourceSha256": "5e2e4315291e1790c3807d068ceaee033b566cf8a81784781021a7ef44e598c9",
+    "operation": "crop-only"
+  },
+  {
+    "file": "qq-avatar-xiaoyu-brown-contact.png",
+    "source": "frames/ep01/s342_0422.jpg",
+    "box": [
+      25,
+      130,
+      70,
+      176
+    ],
+    "size": [
+      45,
+      46
+    ],
+    "use": "qq-appearance",
+    "note": "固定联系人条棕发态；与s343_0425的切换逐帧核对，不推断自动动画。",
+    "sha256": "5f6b0f248f1a0f29abba96fdbb0a8aeba90aa9def8fda850d0aee98763200cf7",
+    "sourceSha256": "45117512c6f97597214d44e906e5b050967145fdcc5698a39b0dec91c8241eaa",
+    "operation": "crop-only"
+  },
+  {
+    "file": "qq-avatar-xiaoyu-black-contact.png",
+    "source": "frames/ep01/s343_0425.jpg",
+    "box": [
+      25,
+      130,
+      70,
+      176
+    ],
+    "size": [
+      45,
+      46
+    ],
+    "use": "qq-appearance",
+    "note": "固定联系人条黑发/灰黑态；原帧有明亮转场，未校色、未用滤镜生成。交叉证据s226_0285与s230_0290。",
+    "sha256": "3beef3b85ae311e7c91ce0d87ac03b2c9ba0860ab718a1e5d9a21b2a44d6011c",
+    "sourceSha256": "7c556db9cf7ce9b8d4205ee194a3bb86aaabc6eb16b0f4cba573b0f1f95e629f",
+    "operation": "crop-only"
+  },
+  {
+    "file": "qq-avatar-xiaoyu-brown-header.png",
+    "source": "frames/ep03/s401_0517.jpg",
+    "box": [
+      101,
+      149,
+      215,
+      278
+    ],
+    "size": [
+      114,
+      129
+    ],
+    "use": "qq-appearance",
+    "note": "小雨本人面板的棕发头像，独立于ep01联系人固定条版本；不声称这些不同时间的局部同时出现。",
+    "sha256": "e4b9ab09ea36f215dcdea41c4ce95e350a53128fa36369de586853a75a433d5b",
+    "sourceSha256": "b629b1114c85e99c9f380bf4384db4e8bd06b7bc979f9b4d789eee87ad7fb4c8",
+    "operation": "crop-only"
+  },
+  {
+    "file": "qq-avatar-yemao-normal-contact.png",
+    "source": "frames/ep10/s354_0448.jpg",
+    "box": [
+      246,
+      341,
+      310,
+      405
+    ],
+    "size": [
+      64,
+      64
+    ],
+    "use": "qq-appearance",
+    "note": "同帧标题头像已灰白，固定联系人条仍是紫发；不将标题变更应用到固定条。",
+    "sha256": "e2ac51eb0f50f37241de8158b495c498616fbbc7e240be7eacba939fbb240c13",
+    "sourceSha256": "15bb1516441e97f696974540b3c7825233679bd78e17d97ddf3e6758992517f4",
+    "operation": "crop-only"
+  },
+  {
+    "file": "qq-avatar-yemao-altered-title.png",
+    "source": "frames/ep10/s354_0448.jpg",
+    "box": [
+      241,
+      66,
+      291,
+      118
+    ],
+    "size": [
+      50,
+      52
+    ],
+    "use": "qq-appearance",
+    "note": "只裁标题栏原有灰白头像；交叉帧s357_0451。画面像素本身不用于认证角色身份或解释异常。",
+    "sha256": "96192600c8b61e208a17bcefc49d028ec186645104ad778bccefaab8806b7933",
+    "sourceSha256": "15bb1516441e97f696974540b3c7825233679bd78e17d97ddf3e6758992517f4",
+    "operation": "crop-only"
+  },
+  {
+    "file": "qq-avatar-jinfuzong-request.png",
+    "source": "frames/ep04/s144_0178.jpg",
+    "box": [
+      472,
+      584,
+      598,
+      718
+    ],
+    "size": [
+      126,
+      134
+    ],
+    "use": "qq-appearance",
+    "note": "系统好友请求中的三毛卡通头像，保留白色原背景；不凭它猜QQ号、签名或未见的其他位置头像。",
+    "sha256": "5260ab9d04603d600686a0f76589fc3a900814ff6ec44480dcc3ecdb41b3e0e7",
+    "sourceSha256": "4bd6e9de1c442745c6110981575fb727fa26021206609d3b88cf57c036b2c1b6",
+    "operation": "crop-only"
+  }
+]
